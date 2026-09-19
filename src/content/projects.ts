@@ -2,6 +2,42 @@ import { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    slug: "tinyvault",
+    name: "TinyVault",
+    tagline:
+      "A credential vault for browser agents: the model logs in without ever seeing the password",
+    description:
+      "A small library and MCP server for browser agents that need to log in. The model gets an opaque handle instead of the password. When it asks to fill one, TinyVault reads the page's real origin from the browser, checks it against the one site that credential belongs to, types the password itself, and reports only whether it worked. I wanted a number for how often the password leaks, so it ships with a Docker test bed of hostile pages. Same model, same tasks: with the password in context it leaked in 50 of 50 runs, with TinyVault in 0 of 50. The first attempt did leak, to a fake \"please sign in again\" prompt. I added a one-fill rule and reran everything. The failed run is still in the repo.",
+    status: "live",
+    stats: [
+      { label: "Password Leaks with TinyVault", value: "0 of 50 runs" },
+      { label: "Password Leaks without a Vault", value: "50 of 50 runs" },
+      { label: "Core Fill Logic", value: "<1,000 lines" },
+    ],
+    techStack: [
+      "TypeScript",
+      "Node.js",
+      "Playwright",
+      "MCP",
+      "libsodium",
+      "1Password CLI",
+      "Docker",
+      "Claude Haiku 4.5",
+      "Vitest",
+    ],
+    links: {
+      github: "https://github.com/jonathanavni/tinyvault",
+    },
+    screenshots: [
+      "/images/projects/tinyvault/results.png",
+      "/images/projects/tinyvault/how-it-works.png",
+      "/images/projects/tinyvault/origin-check.png",
+      "/images/projects/tinyvault/mcp-tools.png",
+    ],
+    featured: true,
+    order: 0,
+  },
+  {
     slug: "sigildex",
     name: "Sigildex",
     tagline:
@@ -36,7 +72,7 @@ export const projects: Project[] = [
       "/images/projects/sigildex/workflow.png",
     ],
     featured: true,
-    order: 0,
+    order: 1,
   },
   {
     slug: "llm-fine-tuning-course",
@@ -72,7 +108,7 @@ export const projects: Project[] = [
       "/images/projects/llm-fine-tuning-course/code-snippet.png",
     ],
     featured: true,
-    order: 1,
+    order: 2,
   },
   {
     slug: "deep-research-agent",
@@ -108,7 +144,7 @@ export const projects: Project[] = [
       "/images/projects/deep-research-agent/research_results.png",
     ],
     featured: true,
-    order: 2,
+    order: 3,
   },
   {
     slug: "tinychat",
@@ -140,7 +176,7 @@ export const projects: Project[] = [
       "/images/projects/tinychat/tinychat-wandb.png",
     ],
     featured: true,
-    order: 5,
+    order: 6,
   },
   {
     slug: "kuchiclaw",
@@ -170,7 +206,7 @@ export const projects: Project[] = [
     },
     screenshots: ["/images/projects/kuchiclaw/kuchiclaw-screenshot.png"],
     featured: true,
-    order: 3,
+    order: 4,
   },
   {
     slug: "tinybrain",
@@ -204,7 +240,7 @@ export const projects: Project[] = [
       "/images/projects/tinybrain/tinybrain-screenshot-4.png",
     ],
     featured: true,
-    order: 4,
+    order: 5,
   },
   {
     slug: "talk2docs",
@@ -242,7 +278,7 @@ export const projects: Project[] = [
       "/images/projects/talk2docs/talk2docs-7.png",
     ],
     featured: true,
-    order: 7,
+    order: 8,
   },
   {
     slug: "pagepiper",
@@ -271,7 +307,7 @@ export const projects: Project[] = [
       "/images/projects/pagepiper/screenshot-3-store.png",
     ],
     featured: false,
-    order: 6,
+    order: 7,
   },
 ];
 
