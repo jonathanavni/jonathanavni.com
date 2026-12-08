@@ -27,12 +27,12 @@ export const metadata: Metadata = {
     template: "%s | Jonathan Avni",
   },
   description:
-    "13+ years shipping developer APIs and payments infrastructure at Coinbase, Paxos, Pinterest, and Yahoo. Now building at the intersection of payments and AI agents.",
+    "13+ years shipping developer APIs and payments infrastructure at Coinbase, Paxos, Pinterest, and Yahoo. Currently building WorkerKit, the new cloud for the AI workforce.",
   metadataBase: new URL("https://jonathanavni.com"),
   openGraph: {
     title: "Jonathan Avni - Product Leader & AI Builder",
     description:
-      "13+ years shipping developer APIs and payments infrastructure at Coinbase, Paxos, Pinterest, and Yahoo. Now building at the intersection of payments and AI agents.",
+      "13+ years shipping developer APIs and payments infrastructure at Coinbase, Paxos, Pinterest, and Yahoo. Currently building WorkerKit, the new cloud for the AI workforce.",
     url: "https://jonathanavni.com",
     siteName: "Jonathan Avni",
     locale: "en_US",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Jonathan Avni - Product Leader & AI Builder",
     description:
-      "13+ years shipping developer APIs and payments infrastructure at Coinbase, Paxos, Pinterest, and Yahoo. Now building at the intersection of payments and AI agents.",
+      "13+ years shipping developer APIs and payments infrastructure at Coinbase, Paxos, Pinterest, and Yahoo. Currently building WorkerKit, the new cloud for the AI workforce.",
   },
   robots: {
     index: true,

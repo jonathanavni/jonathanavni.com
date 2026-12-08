@@ -64,9 +64,17 @@ export function Hero() {
               className="text-lg md:text-xl text-text-secondary leading-relaxed max-w-2xl mb-12"
             >
               13+ years shipping developer APIs and payments infrastructure at
-              Coinbase, Paxos, Pinterest, and Yahoo. Now building at the
-              intersection of payments and AI agents: training models, shipping
-              products, and writing about what I learn.
+              Coinbase, Paxos, Pinterest, and Yahoo. Currently building{" "}
+              <a
+                href="https://workerkit.ai/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-text-primary underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors"
+              >
+                WorkerKit
+              </a>
+              , the new cloud for the AI workforce. This site is where I write
+              about what I learn and post my personal projects.
             </motion.p>
 
             {/* CTAs */}

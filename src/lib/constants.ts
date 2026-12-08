@@ -2,7 +2,7 @@ export const SITE = {
   name: "Jonathan Avni",
   title: "Product Leader & AI Builder",
   description:
-    "13+ years shipping developer APIs and payments infrastructure at Coinbase, Paxos, Pinterest, and Yahoo. Now building at the intersection of payments and AI agents.",
+    "13+ years shipping developer APIs and payments infrastructure at Coinbase, Paxos, Pinterest, and Yahoo. Currently building WorkerKit, the new cloud for the AI workforce.",
   url: "https://jonathanavni.com",
   email: "me@jonathanavni.com",
 } as const;
