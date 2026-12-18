@@ -1,0 +1,16 @@
+---
+title: "Anyone Can Build an Internal App With AI Now. But Where Do They All Run?"
+date: "2026-12-18"
+excerpt: "Uber and Tempo each built a platform for the apps their employees build with AI. Both treat the app itself as untrusted and put the controls in the platform underneath. Most companies don't have the engineers to do that."
+tags: ["AI", "Agents", "Internal Tools", "Security"]
+---
+
+Two companies recently shared their approach:
+
+Uber built [Vibe](https://www.uber.com/us/en/blog/ai-vibe-coding/), a platform for the apps its employees build with AI agents. It counts 30,000+ apps created and 7,500+ in use every week, and more than half the builders work outside engineering. Tempo built [Slate](https://x.com/amdaddeo/status/2132945603604680752), where design runs a request tracker, marketing a launch calendar, and partner operations an app that replaced a third-party tool.
+
+Both made a similar design choice: treat the app itself as untrusted, and put the controls in the platform underneath. An Uber app holds no credentials. Every call it makes runs as the person using it, so that person's existing permissions still apply and Uber didn't use a second set for AI. At Tempo, each app gets its own storage, never sees a real API key, and can only reach the outside services on its list.
+
+So the need is real. Companies want business teams to build tools that make them more productive. But Uber and Tempo have the engineers to build a platform like this and keep it running. Most companies don't, and their employees are building apps with AI all the same.
+
+If your company has no platform team, or a small one: where do the apps people build end up? Do they sit on laptops where security can't see them? Who decides what they can access, and how much they can spend? I'd love to hear how you're thinking about this. Happy to connect.
